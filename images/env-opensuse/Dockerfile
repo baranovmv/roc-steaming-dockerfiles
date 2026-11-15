@@ -44,6 +44,7 @@ RUN zypper -n install \
 RUN zypper -n install \
     pipewire-devel \
     pipewire \
+    pipewire-tools \
     wireplumber \
     dbus-1 \
     meson \

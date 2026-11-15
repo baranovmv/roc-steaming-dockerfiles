@@ -44,6 +44,7 @@ RUN dnf install -y \
 RUN dnf install -y \
     pipewire-devel \
     pipewire \
+    pipewire-utils \
     wireplumber \
     dbus-daemon \
     meson \
